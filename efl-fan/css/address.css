@@ -1,0 +1,124 @@
+.page-container {
+    margin-left: 20%;
+    max-width: 1180px;
+    padding: 0 20px 40px;
+}
+
+.address-content {
+    padding: 40px 20px;
+}
+
+.address-content h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.contact-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.contact-section h2 {
+    color: #1f3d7a;
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #1f3d7a;
+    padding-bottom: 8px;
+}
+
+.contact-section p {
+    margin: 8px 0;
+    line-height: 1.6;
+    color: #555;
+    font-size: 1em;
+}
+
+.map-placeholder {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.map-placeholder h2 {
+    color: #1f3d7a;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    background: #f8f9fa;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    padding: 60px 20px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 1.2em;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .address-content {
+        padding: 20px 15px;
+    }
+
+    .address-content h1 {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-section {
+        padding: 20px;
+    }
+
+    .contact-section h2 {
+        font-size: 1.2em;
+    }
+
+    .map-container {
+        padding: 40px 15px;
+        min-height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .address-content h1 {
+        font-size: 1.8em;
+    }
+
+    .contact-section h2 {
+        font-size: 1.1em;
+    }
+
+    .contact-section p {
+        font-size: 0.9em;
+    }
+}
